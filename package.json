@@ -1,0 +1,13 @@
+{
+  "name": "csp-visualization-lab",
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "helmet": "^7.0.0",
+    "lowdb": "^6.0.1"
+  }
+}

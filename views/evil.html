@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Intentional CSP Violation Page</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+      text-align: center;
+      padding: 50px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+
+    img {
+      max-width: 200px;
+      margin: 20px auto;
+      display: block;
+      border: 1px solid #ccc;
+      padding: 10px;
+      background: #fff;
+    }
+
+    a.button {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    a.button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Intentional CSP Violation Page</h1>
+  <p>This page includes <strong>inline JavaScript without nonce</strong> and an <strong>external image</strong>.</p>
+
+  <img src="https://example.com/logo.png" alt="External Image" />
+
+  <script>
+    console.log("This is inline JS without nonce.");
+  </script>
+
+  <a href="/" class="button">← Go Index</a>
+  <a href="/dashboard" class="link-button">View Dashboard</a>
+
+</body>
+</html>

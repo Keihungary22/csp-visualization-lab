@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSP Report Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <style>
+      body {
+        font-family: sans-serif;
+        background: #f8f9fa;
+        margin: 0;
+        padding: 20px;
+      }
+
+      h1 {
+        text-align: center;
+        color: #222;
+      }
+
+      .stats {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        margin: 20px 0;
+      }
+
+      .stat-box {
+        background: white;
+        border-radius: 8px;
+        padding: 16px 24px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        text-align: center;
+        min-width: 160px;
+      }
+
+      .stat-title {
+        font-size: 0.9rem;
+        color: #888;
+      }
+
+      .stat-value {
+        font-size: 1.4rem;
+        font-weight: bold;
+        margin-top: 4px;
+      }
+
+      .report-list {
+        max-width: 600px;
+        margin: 0 auto;
+        margin-top: 30px;
+      }
+
+      .report-card {
+        background: white;
+        border-left: 4px solid #007bff;
+        padding: 12px 16px;
+        margin-bottom: 12px;
+        border-radius: 6px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        font-size: 0.95rem;
+      }
+
+      .button-container {
+        text-align: center;
+        margin-top: 30px;
+      }
+
+      .btn {
+        background: #007bff;
+        color: white;
+        text-decoration: none;
+        display: inline-block;
+        padding: 10px 20px;
+        font-size: 1rem;
+        border-radius: 6px;
+        transition: background 0.2s;
+      }
+
+      .btn:hover {
+        background: #0056b3;
+      }
+
+      .no-data {
+        text-align: center;
+        color: #999;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSP Report Dashboard</h1>
+
+    <div class="stats">
+      <div class="stat-box">
+        <div class="stat-title">Total Reports</div>
+        <div class="stat-value" id="totalCount">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-title">Reports (Last 7 Days)</div>
+        <div class="stat-value" id="weekCount">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-title">Latest Violation</div>
+        <div class="stat-value" id="latestViolation">-</div>
+      </div>
+    </div>
+
+    <div class="report-list" id="reportContainer"></div>
+
+    <div class="button-container">
+      <a href="http://localhost:4000/evil" class="btn">Trigger Violation →</a>
+    </div>
+
+    <script src="/dashboard.js" nonce="123"></script>
+  </body>
+</html>
